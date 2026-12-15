@@ -11,7 +11,7 @@ I'm an Associate Software Developer at **Webknot Technologies** in Bengaluru, a 
 <p>
   <a href="https://www.linkedin.com/in/likhith-raju-p-775564179/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/likhithraju1/"><img src="https://img.shields.io/badge/LeetCode-30363d?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-  <a href="https://likhithraju.tech"><img src="https://img.shields.io/badge/Portfolio-likhithraju.tech-30363d?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio: likhithraju.tech" /></a>
+  <a href="https://likhithraju.in"><img src="https://img.shields.io/badge/Portfolio-likhithraju.tech-30363d?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio: likhithraju.in" /></a>
   <img src="https://komarev.com/ghpvc/?username=likhithrajudev&style=flat-square&color=30363d&label=profile+views" alt="Profile views" />
 </p>
 
